@@ -1,0 +1,763 @@
+{
+  "summary": {
+    "top1": 0.76,
+    "top3": 0.88,
+    "top5": 0.92,
+    "mrr": 0.8257777777777778,
+    "n": 50
+  },
+  "rows": [
+    {
+      "id": 1,
+      "question": "Is the MUTCD a legal requirement to install a traffic control device?",
+      "gold": [
+        "1D.03"
+      ],
+      "top5": [
+        "1A.04",
+        "1B.06",
+        "1D.03",
+        "1D.06",
+        "2B.01"
+      ],
+      "rank": 3
+    },
+    {
+      "id": 2,
+      "question": "What does fluorescent pink mean on a traffic control device?",
+      "gold": [
+        "1D.05"
+      ],
+      "top5": [
+        "2D.55",
+        "9D.12",
+        "6O.01",
+        "6I.01",
+        "6H.01"
+      ],
+      "rank": null
+    },
+    {
+      "id": 3,
+      "question": "Can a state request permission to use an FHWA interim approval for every jurisdiction in the state at once?",
+      "gold": [
+        "1B.07"
+      ],
+      "top5": [
+        "1B.07",
+        "1B.08",
+        "1B.05",
+        "1B.03",
+        "2K.07"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 4,
+      "question": "What is the minimum mounting height for a roadside sign in a rural area?",
+      "gold": [
+        "2A.15"
+      ],
+      "top5": [
+        "2A.15",
+        "6F.02",
+        "2N.06",
+        "2I.05",
+        "6L.05"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 5,
+      "question": "Which signs can an agency exclude from its sign retroreflectivity maintenance method?",
+      "gold": [
+        "2A.22"
+      ],
+      "top5": [
+        "2A.22",
+        "6F.03",
+        "3A.05",
+        "2E.45",
+        "2A.19"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 6,
+      "question": "Can I add a secondary legend to the face of a STOP sign?",
+      "gold": [
+        "2B.04"
+      ],
+      "top5": [
+        "2B.04",
+        "2A.11",
+        "2A.08",
+        "9B.01",
+        "2A.15"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 7,
+      "question": "When should stop control on the minor road approach be considered based on crash history?",
+      "gold": [
+        "2B.11"
+      ],
+      "top5": [
+        "2B.11",
+        "2B.06",
+        "4C.08",
+        "2B.13",
+        "8B.04"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 8,
+      "question": "How many crashes justify all-way stop control at a four-leg intersection under the crash warrant?",
+      "gold": [
+        "2B.13"
+      ],
+      "top5": [
+        "2B.13",
+        "2B.12",
+        "2B.11",
+        "4C.08",
+        "2B.17"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 9,
+      "question": "What entering volume is needed for the 8-hour all-way stop warrant?",
+      "gold": [
+        "2B.16"
+      ],
+      "top5": [
+        "2B.16",
+        "2B.12",
+        "2B.17",
+        "2B.14",
+        "2B.13"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 10,
+      "question": "What factors should an engineering study consider when setting a speed limit in a speed zone?",
+      "gold": [
+        "2B.21"
+      ],
+      "top5": [
+        "2B.21",
+        "2G.26",
+        "7B.05",
+        "2C.40",
+        "6G.08"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 11,
+      "question": "When should a No Turn on Red sign be considered?",
+      "gold": [
+        "2B.60"
+      ],
+      "top5": [
+        "2B.60",
+        "2B.59",
+        "8D.11",
+        "2D.37",
+        "4F.15"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 12,
+      "question": "Can horizontal curve warning devices be omitted on low-speed streets?",
+      "gold": [
+        "2C.06"
+      ],
+      "top5": [
+        "2C.06",
+        "2B.46",
+        "6L.07",
+        "2C.07",
+        "6B.04"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 13,
+      "question": "Does the chevron alignment sign have a border?",
+      "gold": [
+        "2C.08"
+      ],
+      "top5": [
+        "2C.08",
+        "2C.10",
+        "2C.07",
+        "3G.03",
+        "2A.10"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 14,
+      "question": "Should a speed hump warning sign have an advisory speed plaque?",
+      "gold": [
+        "2C.27"
+      ],
+      "top5": [
+        "2C.27",
+        "6H.32",
+        "2C.59",
+        "2B.21",
+        "3B.30"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 15,
+      "question": "Should street name signs at a freeway off-ramp terminal show the freeway's name to crossroad traffic?",
+      "gold": [
+        "2D.45"
+      ],
+      "top5": [
+        "2D.45",
+        "2D.46",
+        "2D.50",
+        "2E.01",
+        "6I.02"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 16,
+      "question": "Can a freeway use consecutive interchange exit numbering?",
+      "gold": [
+        "2E.22"
+      ],
+      "top5": [
+        "2E.22",
+        "2E.34",
+        "2E.23",
+        "2E.26",
+        "2E.24"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 17,
+      "question": "How many phases and lines can a changeable message sign message have?",
+      "gold": [
+        "2L.05"
+      ],
+      "top5": [
+        "6L.05",
+        "2L.08",
+        "2L.01",
+        "2L.02",
+        "2L.05"
+      ],
+      "rank": 5
+    },
+    {
+      "id": 18,
+      "question": "How far ahead of a crosswalk on a multi-lane uncontrolled approach do Yield Here to Pedestrians signs go?",
+      "gold": [
+        "2B.19",
+        "3B.19"
+      ],
+      "top5": [
+        "2B.19",
+        "3B.19",
+        "7B.03",
+        "2C.55",
+        "9B.12"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 19,
+      "question": "What colors are allowed for pavement markings?",
+      "gold": [
+        "3A.03"
+      ],
+      "top5": [
+        "6J.03",
+        "3J.03",
+        "3A.03",
+        "3B.22",
+        "3H.01"
+      ],
+      "rank": 3
+    },
+    {
+      "id": 20,
+      "question": "How wide is a normal longitudinal pavement marking line?",
+      "gold": [
+        "3A.04"
+      ],
+      "top5": [
+        "3A.04",
+        "9E.06",
+        "3B.09",
+        "3B.06",
+        "3E.02"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 21,
+      "question": "When are center line markings required on urban arterials?",
+      "gold": [
+        "3B.02"
+      ],
+      "top5": [
+        "3B.02",
+        "3B.01",
+        "2C.06",
+        "2C.32",
+        "6H.29"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 22,
+      "question": "Which roads require edge line markings?",
+      "gold": [
+        "3B.10"
+      ],
+      "top5": [
+        "3B.09",
+        "3D.03",
+        "3B.10",
+        "3B.28",
+        "3B.29"
+      ],
+      "rank": 3
+    },
+    {
+      "id": 23,
+      "question": "Can I paint a stop line where drivers face a YIELD sign?",
+      "gold": [
+        "3B.19"
+      ],
+      "top5": [
+        "3B.19",
+        "2B.18",
+        "9B.01",
+        "6E.06",
+        "2B.19"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 24,
+      "question": "Should crosswalks be marked at signalized intersections?",
+      "gold": [
+        "3C.02"
+      ],
+      "top5": [
+        "3C.01",
+        "4A.09",
+        "3C.09",
+        "3C.03",
+        "3B.26"
+      ],
+      "rank": 9
+    },
+    {
+      "id": 25,
+      "question": "What is the minimum number of longitudinal bars for a high-visibility crosswalk?",
+      "gold": [
+        "3C.05"
+      ],
+      "top5": [
+        "3C.05",
+        "3C.06",
+        "3C.07",
+        "3C.03",
+        "3C.08"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 26,
+      "question": "Can green-colored pavement be used inside a crosswalk or behind a sharrow?",
+      "gold": [
+        "3H.06"
+      ],
+      "top5": [
+        "9E.09",
+        "3H.06",
+        "9E.10",
+        "9A.03",
+        "9E.17"
+      ],
+      "rank": 2
+    },
+    {
+      "id": 27,
+      "question": "For the eight-hour vehicular volume signal warrant, when can I use the 70 percent volume columns?",
+      "gold": [
+        "4C.02"
+      ],
+      "top5": [
+        "4C.02",
+        "2B.16",
+        "4C.03",
+        "4C.01",
+        "4C.05"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 28,
+      "question": "For the pedestrian volume signal warrant, can each direction be evaluated separately on a divided street with a wide median?",
+      "gold": [
+        "4C.05"
+      ],
+      "top5": [
+        "4C.05",
+        "4J.01",
+        "2B.16",
+        "4C.03",
+        "4C.02"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 29,
+      "question": "Before using the crash experience signal warrant, do alternatives need to be tried first?",
+      "gold": [
+        "4C.08"
+      ],
+      "top5": [
+        "4C.08",
+        "4C.10",
+        "4B.03",
+        "4C.01",
+        "2B.13"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 30,
+      "question": "What is the minimum vertical clearance under a signal head mounted over the roadway?",
+      "gold": [
+        "4D.09"
+      ],
+      "top5": [
+        "2A.15",
+        "2G.03",
+        "4T.03",
+        "4D.10",
+        "2C.25"
+      ],
+      "rank": 6
+    },
+    {
+      "id": 31,
+      "question": "What size must arrow signal indications be?",
+      "gold": [
+        "4E.02"
+      ],
+      "top5": [
+        "4E.02",
+        "4H.07",
+        "4M.02",
+        "4I.02",
+        "4F.04"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 32,
+      "question": "When should a red clearance interval follow the yellow change interval?",
+      "gold": [
+        "4F.17"
+      ],
+      "top5": [
+        "4F.17",
+        "4H.11",
+        "4F.19",
+        "4N.03",
+        "4J.03"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 33,
+      "question": "When are countdown pedestrian signals required?",
+      "gold": [
+        "4I.04"
+      ],
+      "top5": [
+        "4I.04",
+        "9E.12",
+        "4I.02",
+        "4E.01",
+        "2B.58"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 34,
+      "question": "What walking speed is used to compute pedestrian clearance time?",
+      "gold": [
+        "4I.06"
+      ],
+      "top5": [
+        "4I.06",
+        "8D.09",
+        "4K.03",
+        "4I.02",
+        "4U.02"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 35,
+      "question": "Can a pedestrian hybrid beacon be installed where there is no marked crosswalk?",
+      "gold": [
+        "4J.01"
+      ],
+      "top5": [
+        "4J.01",
+        "4J.02",
+        "3C.02",
+        "4U.02",
+        "4J.03"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 36,
+      "question": "Which warning signs can a rectangular rapid flashing beacon supplement?",
+      "gold": [
+        "4L.01"
+      ],
+      "top5": [
+        "4L.01",
+        "4L.02",
+        "4L.03",
+        "3D.01",
+        "6L.07"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 37,
+      "question": "What features are needed when two accessible pedestrian push buttons are less than 10 feet apart?",
+      "gold": [
+        "4K.02"
+      ],
+      "top5": [
+        "4K.02",
+        "4K.05",
+        "4I.05",
+        "4K.03",
+        "4K.01"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 38,
+      "question": "When can a bicycle signal face be used?",
+      "gold": [
+        "4H.01"
+      ],
+      "top5": [
+        "4H.07",
+        "4H.08",
+        "9F.02",
+        "4H.03",
+        "4H.01"
+      ],
+      "rank": 5
+    },
+    {
+      "id": 39,
+      "question": "During the transition into railroad or emergency vehicle preemption, can the yellow change interval be shortened?",
+      "gold": [
+        "4F.19",
+        "8D.09"
+      ],
+      "top5": [
+        "4F.19",
+        "4I.06",
+        "4F.20",
+        "4I.04",
+        "6L.04"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 40,
+      "question": "How do I determine taper length for a work zone lane closure?",
+      "gold": [
+        "6B.08"
+      ],
+      "top5": [
+        "6N.06",
+        "6B.08",
+        "6N.19",
+        "6L.06",
+        "6N.12"
+      ],
+      "rank": 2
+    },
+    {
+      "id": 41,
+      "question": "What class of high-visibility safety apparel must workers wear in a temporary traffic control zone?",
+      "gold": [
+        "6C.05"
+      ],
+      "top5": [
+        "6C.05",
+        "6C.04",
+        "7D.02",
+        "6A.02",
+        "6M.02"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 42,
+      "question": "What training and abilities should a flagger have?",
+      "gold": [
+        "6D.01"
+      ],
+      "top5": [
+        "6D.01",
+        "6L.02",
+        "6D.06",
+        "6D.05",
+        "5A.04"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 43,
+      "question": "How tall must traffic cones be on freeways and how are they retroreflectorized at night?",
+      "gold": [
+        "6K.03"
+      ],
+      "top5": [
+        "6K.03",
+        "2C.22",
+        "6D.02",
+        "6A.05",
+        "2B.60"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 44,
+      "question": "What sign marks the end of a reduced school speed limit zone?",
+      "gold": [
+        "7B.05"
+      ],
+      "top5": [
+        "7B.05",
+        "7B.06",
+        "6G.08",
+        "2C.40",
+        "2B.21"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 45,
+      "question": "When can adult crossing guards be used at school crossings?",
+      "gold": [
+        "7D.01"
+      ],
+      "top5": [
+        "7D.01",
+        "7D.02",
+        "7A.01",
+        "4C.06",
+        "2A.12"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 46,
+      "question": "How many crossbuck signs are needed on each highway approach to a railroad crossing?",
+      "gold": [
+        "8B.03"
+      ],
+      "top5": [
+        "8B.03",
+        "8B.04",
+        "9B.23",
+        "8C.02",
+        "8B.06"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 47,
+      "question": "Where should bike lane symbol markings be placed along a bicycle lane?",
+      "gold": [
+        "9E.01"
+      ],
+      "top5": [
+        "9E.01",
+        "9E.07",
+        "9B.04",
+        "9D.03",
+        "3B.21"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 48,
+      "question": "Can shared-lane markings be used on a 45 mph road?",
+      "gold": [
+        "9E.09"
+      ],
+      "top5": [
+        "9E.09",
+        "3B.25",
+        "3B.12",
+        "3B.14",
+        "3B.13"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 49,
+      "question": "When should a bike box be considered at a signalized intersection?",
+      "gold": [
+        "9E.12"
+      ],
+      "top5": [
+        "9B.18",
+        "9E.12",
+        "9E.11",
+        "9D.13",
+        "9D.03"
+      ],
+      "rank": 2
+    },
+    {
+      "id": 50,
+      "question": "What is the MUTCD definition of a crosswalk?",
+      "gold": [
+        "1C.02"
+      ],
+      "top5": [
+        "1A.04",
+        "6A.04",
+        "1B.08",
+        "2G.04",
+        "1A.01"
+      ],
+      "rank": 9
+    }
+  ]
+}
