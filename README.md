@@ -1,5 +1,9 @@
 # MUTCD Q&A
 
+**[Try the live app](https://mutcd-q.streamlit.app/)**
+
+![MUTCD Q&A answering "HAWK signal at a midblock crossing" with Section 4J.01](docs/demo.png)
+
 Search the MUTCD 11th Edition (with Revision 1) in plain English and get the matching sections, with paragraph numbers, provision types and page numbers.
 
 Example: *"When are countdown pedestrian signals required?"* returns Section 4I.04, Paragraph 1 (Standard): required where the pedestrian change interval is more than 7 seconds.
